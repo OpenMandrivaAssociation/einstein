@@ -1,10 +1,10 @@
 Summary:	Remake of old DOS game Sherlock which was inspired by Albert Einstein's puzzle
 Name:		einstein
 Version:	2.0
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Games/Puzzles
-Url:		https://games.flowix.com/en/index.html
+Url:		https://web.archive.org/web/20120928074117/http://games.flowix.com/en/index.html
 Source:		http://www.babichev.info/files/einstein/%{name}-%{version}-src.tar.gz
 Source1:	%{name}-1.0-html-pages.tgz
 Source2:	%{name}-wrapper
