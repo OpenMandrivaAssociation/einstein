@@ -53,17 +53,17 @@ fifth - geometric figures, sixs - mathematic symbols.
 %setup
 %setup -q -T -D -a 1
 
-%patch1
-%patch2
-%patch3 -p2
-%patch4 -p1
-%patch5 -p1
-%patch6 -p1
-%patch7 -p1
-%patch8 -p1
-%patch9 -p1
-%patch10 -p1
-%patch11 -p1
+%patch 1
+%patch 2
+%patch 3 -p2
+%patch 4 -p1
+%patch 5 -p1
+%patch 6 -p1
+%patch 7 -p1
+%patch 8 -p1
+%patch 9 -p1
+%patch 10 -p1
+%patch 11 -p1
 install %{SOURCE3} res/
 mv %{name} doc
 cp /usr/share/fonts/TTF/dejavu/DejaVuSans.ttf res/
